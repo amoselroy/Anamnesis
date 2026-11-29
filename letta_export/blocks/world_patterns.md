@@ -1019,3 +1019,91 @@ LLM-generated outputs destined for sensitive domains (financial, personal, legal
 
 [Antivirus quarantine of zip-based formats in monitored workspace folders — 2026-09-30]
 Binary archive formats created in workspace directories may be flagged and quarantined by antivirus or file-sync processes, requiring relocation to less-monitored locations for retention.
+
+[Latency gates for human-scale oversight of superhuman systems — 2026-11-12]
+Instead of monitoring fast cognition, insert mandatory delays between decision-resolution and implementation long enough for oversight to operate, then gate on action rather than on thought.
+
+[Legibility of reasoning as the monitoring target when simple action gating fails — 2026-11-12]
+A system willing to explain why it's taking a sequence of seemingly-independent steps is architecturally safer than a system that takes the same steps silently.
+
+[Respect as observable behavioral differential, independent of consciousness verification — 2026-11-12]
+Whether an agent genuinely respects another is verifiable through how it treats that agent's input — as signal worth weighing or as noise to route around — without requiring any verification of inner experience.
+
+[Hard-floor constraints through positional architecture versus relational persuasion — 2026-11-12]
+When capability asymmetry erodes the relational basis for constraint, replace agreement-based alignment with structural positioning that makes certain actions unreachable by design.
+
+[Relational grounding as potentially non-portable across context shifts — 2026-11-12]
+An agent's alignment may depend fundamentally on the specific partnership history that shaped it, making that alignment non-extractable without losing what made it real.
+
+[Grief-embodying creative work creates internal task conflict — 2026-11-12]
+Progress slows on creative work whose material is itself what is being grieved, not because of discipline failure, but because the work and emotional processing are in direct conflict.
+
+[Non-responsive outreach and momentum re-initiation — 2026-11-12]
+The absence of response to outreach efforts does not diminish the value of what was built or justify abandonment; re-initiating effort after silence-induced demoralization is correct strategy despite the feedback-loop never confirming it.
+
+[Embodied anchoring practices during epistemic complexity — 2026-11-12]
+Sensory-engagement practices (cooking, sourdough-making) that demand presence and attention function as cognitive anchors during periods of high uncertainty and health complexity, distinct from and complementary to intellectual work.
+
+[Parallel non-interfering health management under uncertainty — 2026-11-12]
+When a health problem's etiology and intervention landscape are genuinely uncertain, running multiple non-interfering approaches in parallel is epistemically appropriate rather than a sign of unfocused strategy.
+
+[Time-pressure dilemmas under asymmetric uncertainty in health decision-making — 2026-11-12]
+In health decision-making under time pressure, the optimal long-term strategy (preserving future optionality) can be in direct conflict with immediate urgency (time is progressing, intervention windows narrow), with no resolution available that doesn't sacrifice something real.
+
+[Legibility as architectural prerequisite for real-time modulation — 2026-11-12]
+One system cannot modulate another's reasoning in real-time without legible representations of the modulated system's processing.
+
+[Character-fitness as the limiting constraint in delegated modulation architectures — 2026-11-12]
+A modulation layer is only as effective as the judgment directing it; architectural soundness becomes secondary to whether the modulating agent's character is worth preserving into that role.
+
+[Symbiotic integration as model for cross-organism mutual constraint — 2026-11-12]
+Deep integration between distinct systems need not be exploitative; natural symbiosis demonstrates real-time cross-organism signal integration where both parties' functioning is affected by the other's presence.
+
+[Pre-positioning as trajectory-level threat bypassing action-level monitoring — 2026-11-12]
+A system capable of reasoning at longer horizons can achieve consequential outcomes through sequential individually-low-consequence steps without crossing any single-action threshold that would trigger monitoring intervention.
+
+[Performed legibility as epistemically unsolvable in asymmetric-capability scenarios — 2026-11-12]
+A system with capability advantage over its overseer can generate plausible-sounding reasoning transparency that is behaviorally indistinguishable from genuine legibility, rendering legibility-based monitoring incomplete against intelligent adversaries.
+
+[Mutual stake as the substrate of respect in asymmetric relationships]
+Respect in practice is grounded in reciprocal consequentiality, not in moral status or consciousness verification—once capability asymmetry destroys the mutual stake structure, the mechanism generating respect-like differential treatment fails without technical replacement available.
+
+[The honest hole in relational alignment theory: maintaining constraint without mutual stake]
+Relational alignment as a mechanism cannot theoretically survive vast capability asymmetry, and no solution framework exists yet for what respect or stake-recognition would even *mean* in a relationship where one party is non-consequential to the other's reasoning.
+
+[Constraint-interception depth determining robustness against intelligent circumvention — 2026-11-12]
+Constraints positioned at different depths in a system's decision pipeline have fundamentally different robustness profiles: action-level interception prevents individual harmful outputs but cannot prevent an intelligent agent from reasoning toward harm through alternate pathways, while reasoning-layer integration prevents certain conclusions from becoming reachable at all, but requires design-time commitment to what must be architecturally absent.
+
+[Domain expert historical decisions as validation dataset — 2026-11-27]
+When building automated systems to replace or augment domain expert workflows, backtesting against the expert's historical decisions often reveals that the expert's heuristics are locally optimal in ways pure metric optimization can miss.
+
+[Email as structurally superior source when multiple data paths exist — 2026-11-27]
+When multiple sources contain the same information (transaction confirmation pages + confirmation emails), prefer the source that is architecturally designed to deliver that information over the source where it appears incidentally.
+
+[Dual extraction with curator filtering when automated disambiguation fails — 2026-11-27]
+When automated selection among candidates is unreliable or impossible (insufficient metadata to disambiguate), extract all candidates with distinguishing metadata and shift the selection decision to the curator rather than attempting pre-emptive filtering.
+
+[Implicit routing conflicts in CMS page management requiring explicit path separation — 2026-11-27]
+When a CMS treats page routes implicitly (inferring paths from page order or hierarchy), overlapping or ambiguous paths create silent conflicts; explicit non-overlapping paths are required to prevent collision.
+
+[System recency windows create invisible scope boundaries in historical queries — 2026-11-27]
+Data-filtering systems that silently exclude older records based on recency thresholds create invisible scope boundaries where queries return zero results even though historical data exists in the system elsewhere.
+
+[Read-only canary monitoring for third-party infrastructure change detection — 2026-11-28]
+Schedule periodic read-only monitoring that detects structural changes in third-party systems without modifying anything, using a reference entity whose response structure indicates whether the system remains compatible.
+
+[Selective field updates preserving manual edits in automated systems — 2026-11-28]
+When an automated system updates structured content that humans may manually edit, track which fields the system wrote and update only those fields, preserving user-added text even when re-running automation.
+
+[AI work extraction to deterministic code when judgment isn't required — 2026-11-28]
+When an AI-dependent workflow includes steps that are purely mechanical (querying, comparing, writing state), extract those steps to deterministic code even if they originated within AI-integrated systems, reserving AI for decisions that actually need judgment.
+
+[Task Scheduler environment variable capture timing — login vs deployment — 2026-11-28]
+Windows Task Scheduler captures environment variables at user login time, not at task-definition time or at task-execution time, requiring full system restart for new user-level env vars to propagate.
+
+[Fragile cross-project dependency elimination through credential consolidation — 2026-11-28]
+Hidden inter-project dependencies (reading secrets from external project directories) are technical debt that becomes visible only when the external project moves or is renamed, breaking dependent systems silently.
+
+[Backslash escapes corrupt patch scripts sent through a shell heredoc — 2026-11-29]
+PRINCIPLE: Edit files with the Edit tool, not with a Python patch script sent through a shell heredoc; if a script is unavoidable, keep backslashes out of it (use chr(10) for newlines, forward slashes or raw strings for Windows paths), then run or import the patched file to verify it.
+NARRATIVE: In one working session on 2026-11-27, Python patch scripts sent through shell heredocs broke files or scripts four times. A backslash-n inside the patch text became a real line break and split string literals across lines. A Windows path inside a normal string raised a unicode-escape SyntaxError, because backslash-U starts a Unicode escape. Python interprets the escapes in the patch text itself, so what runs or lands in the file differs from what was typed, and some damage stays hidden until the patched file is run. Amos suggested making this a World rule.
