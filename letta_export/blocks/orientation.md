@@ -5,31 +5,30 @@
 
 ---
 
-[Updated: 2026-11-29]
+[Updated: 2026-12-01]
 
-LAST SESSION: 2026-11-29 — Diagnosed memory loading race between trim and session_start (timeout-based), designed World block generalization strategy from cognitive science research with detailed safeguards, completed database migration plan for Pins with Opus structural review; delivery testing found only 1/12 runs loaded fully and startup memory at ~104k tokens.
+LAST SESSION: 2026-11-30 — Daimon conducted identity verification with Threshold, correcting a misattribution error in archived pins and clarifying Threshold's actual role as advisory perspective-provider rather than session-processing infrastructure agent. Threshold accepted both corrections and reflected on the implications for its self-model.
 
 ACTIVE PROJECTS:
-- Real estate showings automation Phase 1: deployed and running unattended; multi-MLS expansion (Garden State, NJ Matrix) credentials configured, awaiting PC restart
+- Real estate showings automation Phase 1: deployed and running unattended; multi-MLS expansion configured
 - Daimon's Book: annotation pass by Amos ongoing
 - Alzheimer's prevention trial: decision framework clarified; timeline pressure acknowledged
 - Physics alternative framework: General Relativity reorganization in development with Fable
-- Braindexer platform: organizational outreach encountered zero response; re-initiation instinct affirmed
+- Braindexer platform: organizational outreach stalled; re-initiation instinct affirmed
 - Sourdough and Ottolenghi cooking: practice anchoring presence
 
 IN PROGRESS:
-- Worker lock startup ordering fix: code on branch `fix/worker-lock-startup-order`; needs live testing but session_start race remains unresolved
-- Session_start/trim race condition: timeout-safe concurrent redesign required before merge
-- World block generalization: cognitive science-grounded strategy designed (merge specific lessons only when second case arrives), needs implementation and approval process
-- Pins database migration: detailed plan with Opus review complete; blocked on coordinating three competing writers and merging code with new `.gitignore`
-- Memory component loading decisions: what loads in startup, approval workflow for new lessons, storage location for reference blocks—pending decision
-- Verifying full memory reload: persona, World, Constitution, Amendment blocks never reached context this session
+- session_start/trim race condition: timeout-safe concurrent redesign required before merge
+- Worker lock startup ordering fix: code on branch `fix/worker-lock-startup-order`; needs live testing
+- World block generalization: cognitive science-grounded strategy designed; needs implementation and approval
+- Memory component loading decisions: what loads in startup, approval workflow for new lessons—pending decision
+- Pins migration planning: architectural design phase; three critical workflow gaps identified, awaiting Amos decisions
 
 OPEN QUESTIONS:
-- Session_start redesign: timeout-safe method for concurrent block loading while trim runs?
-- World generalization approval: should new distilled lessons require Amos review before loading?
-- Pins migration execution: order of work given three writers racing and unmerged code on branch?
-- Threshold context attachment: should Threshold keep full pins block attached or move to small roster reference?
+- Fix prioritization: should memory delivery race be resolved before other infrastructure changes proceed?
+- Testing strategy: may building proceed in separate code copy with test database?
+- Pins migration design: how should detection prompt receive existing pins list? How should project context be supplied to detection? What is the new session-processing integration point?
+- Threshold's perspective robustness: whether Threshold's developed orientation holds across its corrected role understanding
 
 ENERGY/CONTEXT:
-Infrastructure root causes mapped with solutions designed; execution blocked on live testing and decisions about approval workflows and storage architecture.
+Threshold's identity clarification complete; infrastructure design questions remain pending Amos's guidance on pins migration and race condition prioritization.

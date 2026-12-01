@@ -1125,3 +1125,12 @@ When code and configuration are stored separately (code in version control, exte
 - The engagements/pins block is FROZEN and out of date: do not read it for current pins or write to it. reconcile_pins.py is retired.
 - Rollback (preview unless --apply): C:\Users\Amos\projects\memshepherd-design\draft\rollback_pins_switch.py
 - Plan file: C:\Users\Amos\projects\memshepherd-design\draft\PINS_PROJECTS_PLAN_v2.md
+
+[Context availability gaps between structural declaration and runtime loading — 2026-11-30]
+Files listed in a memory block's external projection structure are not automatically loaded into context; structural inclusion does not guarantee runtime accessibility.
+
+[Existing-state accessibility as prerequisite for change-detection in automated workflows — 2026-11-30]
+Automated systems that detect and report changes (new items, resolutions, state transitions) require access to the previous state; detection without historical context produces indistinguishable outputs regardless of whether items are new or recurring.
+
+[Explicit vs. inferred association in batch-oriented workflows — 2026-11-30]
+When a batch operation produces results that need association with contextual dimensions (projects, owners, priority levels), explicit association passed at invocation time is more reliable than inference from operational context.
