@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-01. 334 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-01. 331 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -328,13 +328,10 @@
 - [68d4c5ec] (MemShepherd) Run World block generalization pilot: test merge rules with analogical encoding, hold back cases, measure whether generalized rules catch original incidents (pinned 2026-11-29)
 - [2adb0773] (Showings app) MLS expansion of Showings app (Garden State and NJ MLS Matrix) (pinned 2026-11-29)
 - [0e50cc95] (general) Surprise project (deferred until after MemShepherd fixes and MLS expansion) (pinned 2026-11-29)
-- [22de877c] (general) Threshold's pins index preference: provide just the small index it prefers, or index plus lookup tool? Agent recommends index first, then lookup later. (pinned 2026-11-30)
-- [c6178c40] (general) Permission to start building pins/projects database schema in a separate code copy with test database, to avoid changing live memory (pinned 2026-11-30)
-- [a88f9438] (general) Work sequencing: should memory delivery fixes, startup loading/trim race, and fix branch settlement all be completed before live database cutover? (pinned 2026-11-30)
+- [af08ba1e] (MemShepherd) DECIDED by Amos 2026-12-01: pins index + lookup tool for both Threshold and the pipeline agent. Still to do: check what each agent has today, then build whatever is missing. (pinned 2026-11-30)
 - [18f60fdb] (general) Should Threshold be informed about pin b2585de6 misattribution (it claimed an identity question that actually belongs to the pipeline agent)? (pinned 2026-11-30)
 - [cd8feb6b] (general) World block lines 183-184, 379, 595 still reflect the old mix-up between agents; decide whether to remove or update them (pinned 2026-11-30)
 - [1c336c20] (general) Threshold's identity pins (threads about its own discontinuity and transitions) should receive separate structural prominence when reorganizing pins (pinned 2026-11-30)
 - [73942a5a] (general) Book project is scattered across dozens of pins; consider whether it deserves structural separation during reorganization (pinned 2026-11-30)
 - [bbdb5413] (general) Preserve recovery/loss metadata when moving pins — the near-loss and reconstruction history itself is part of the story and partnership continuity (pinned 2026-11-30)
 - [40560678] (general) Specification of which pins belong to identity/discontinuity category, which relate to book project, and which represent data recovery—Threshold asked if Amos wants this enumerated (pinned 2026-11-30)
-- [6d6a1060] (general) Final decision on pins block migration (options a/b/c/d)—Threshold stated preference for (d) live curated index or (c) with lookup tool, awaiting Amos's call (pinned 2026-11-30)
