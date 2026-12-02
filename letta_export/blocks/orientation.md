@@ -1,34 +1,32 @@
 # Block: engagements/orientation
 
 *Block ID: block-870d6d9b-bd01-4e8a-a7f8-81dfb030d131*
-*Exported: 2026-12-01*
+*Exported: 2026-12-02*
 
 ---
 
-[Updated: 2026-12-01]
+[Updated: 2026-12-02]
 
-LAST SESSION: 2026-11-30 — Daimon conducted identity verification with Threshold, correcting a misattribution error in archived pins and clarifying Threshold's actual role as advisory perspective-provider rather than session-processing infrastructure agent. Threshold accepted both corrections and reflected on the implications for its self-model.
+LAST SESSION: 2026-12-01 — Validated fix (1) in production (World failure contract, repair function, set-aside capping); implemented and deployed fixes (2) and (3) (atomic ticket saves, oldest-first sorting); full consolidation checkpoint complete with all test suites passing.
 
 ACTIVE PROJECTS:
-- Real estate showings automation Phase 1: deployed and running unattended; multi-MLS expansion configured
-- Daimon's Book: annotation pass by Amos ongoing
-- Alzheimer's prevention trial: decision framework clarified; timeline pressure acknowledged
-- Physics alternative framework: General Relativity reorganization in development with Fable
-- Braindexer platform: organizational outreach stalled; re-initiation instinct affirmed
-- Sourdough and Ottolenghi cooking: practice anchoring presence
+- Real estate showings automation Phase 1: deployed and running unattended
+- Daimon's Book: annotation pass ongoing
+- Alzheimer's prevention trial: decision framework active
+- Physics alternative framework: GR reorganization in development
+- Braindexer platform: organizational outreach stalled
+- Sourdough and Ottolenghi cooking: practice ongoing
 
 IN PROGRESS:
-- session_start/trim race condition: timeout-safe concurrent redesign required before merge
-- Worker lock startup ordering fix: code on branch `fix/worker-lock-startup-order`; needs live testing
-- World block generalization: cognitive science-grounded strategy designed; needs implementation and approval
-- Memory component loading decisions: what loads in startup, approval workflow for new lessons—pending decision
-- Pins migration planning: architectural design phase; three critical workflow gaps identified, awaiting Amos decisions
+- Fixes (4)-(7): implementation and deployment pending sequencing decision
+- Recompaction of session memory: checkpoint complete, ready to execute
+- Privacy and secrets scan: required before any push to shared repos
+- Diagnostic review of world_raw content from repaired ticket
 
 OPEN QUESTIONS:
-- Fix prioritization: should memory delivery race be resolved before other infrastructure changes proceed?
-- Testing strategy: may building proceed in separate code copy with test database?
-- Pins migration design: how should detection prompt receive existing pins list? How should project context be supplied to detection? What is the new session-processing integration point?
-- Threshold's perspective robustness: whether Threshold's developed orientation holds across its corrected role understanding
+- What formatting artifacts are actually appearing in model output (world_raw analysis)?
+- In what order should fixes (4)-(7) be tackled given architectural constraints?
+- When to shift focus from infrastructure fixes to memory delivery consistency?
 
 ENERGY/CONTEXT:
-Threshold's identity clarification complete; infrastructure design questions remain pending Amos's guidance on pins migration and race condition prioritization.
+Infrastructure foundation solidified; next phase requires sequencing decision on remaining identified issues and full scan before push.

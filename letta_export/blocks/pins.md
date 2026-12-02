@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-01. 331 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-02. 366 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -335,3 +335,38 @@
 - [73942a5a] (general) Book project is scattered across dozens of pins; consider whether it deserves structural separation during reorganization (pinned 2026-11-30)
 - [bbdb5413] (general) Preserve recovery/loss metadata when moving pins — the near-loss and reconstruction history itself is part of the story and partnership continuity (pinned 2026-11-30)
 - [40560678] (general) Specification of which pins belong to identity/discontinuity category, which relate to book project, and which represent data recovery—Threshold asked if Amos wants this enumerated (pinned 2026-11-30)
+- [d2039240] (general) Undo script: fix gaps in rollback_pins_switch.py (race conditions on pin additions, git reset risks, partial failures). Currently blocked from use with --apply. (pinned 2026-11-30)
+- [1d2b7757] (general) Opus review findings: remaining medium/low priority items (project rename aliases, date validation, legacy key targeting, non-atomic writes, TLS certificate verification, pin text starting with dash) (pinned 2026-11-30)
+- [d0348a27] (general) Manual: update SETUP.md to reflect pins and projects move to Neon database (pinned 2026-11-30)
+- [3a9dc111] (general) Manual: recheck all sections marked [June] for accuracy against current code (pinned 2026-11-30)
+- [b4396256] (general) Manual: confirm that local ARCHITECTURE.md, HELP.md and tools_info.md updates have synced to Google Drive (pinned 2026-11-30)
+- [15f325b7] (general) Threshold role questions: when to tell Threshold about session-processing traffic from May-July 2026, whether to ask it to draft new memory_persona, whether to update older World entries (pinned 2026-11-30)
+- [ed3b6892] (general) Showings app: MLS expansion (Garden State, NJ MLS Matrix) - prerequisite to surprise project (pinned 2026-11-30)
+- [9c9a265d] (general) Surprise project: waiting for MemShepherd updates/fixes and Showings MLS expansion to be complete (pinned 2026-11-30)
+- [be88778e] (general) Lock-fix branch: determine whether it should be merged before cutover, and address any loading race conditions (pinned 2026-11-30)
+- [bf73c670] (general) World block: decide whether to add dated corrections to older entries that still give pipeline work to Threshold (lines 183-184, 379, 595) (pinned 2026-11-30)
+- [31148ed8] (general) Constitution and Amendment: review together with Amos (pinned 2026-11-30)
+- [d7871613] (general) Remove-the-rule ablation pilot: conduct and analyze (pinned 2026-11-30)
+- [0573490a] (general) Check lock test results when reopening: verify old lock was taken over, both tickets finished, pins and World lessons were saved. If World shows nothing new, don't take at face value due to bug. (pinned 2026-12-01)
+- [e45a47ec] (general) Run Opus design review to solve seven archiving problems: failed AI calls losing lessons, progress saved late, tickets sorted by name not time, exit worker missing tickets, backup running alongside exit, World trim file race, memory load exceeding time limit. (pinned 2026-12-01)
+- [60cd3c43] (general) Build and test fixes in separate code copy based on Opus design approval. (pinned 2026-12-01)
+- [2b1debcc] (general) Run free ultrareview on branch after checking for secrets and personal details. (pinned 2026-12-01)
+- [03354640] (general) Fix ultrareview findings, then go live and merge to main. (pinned 2026-12-01)
+- [30d0a589] (general) Add more MLS systems to Showings (earlier plan resumes after archiving fixes). (pinned 2026-12-01)
+- [2b891ebb] (general) Work on surprise project (follows MLS systems work). (pinned 2026-12-01)
+- [399073b4] (general) Test whether background hook output is delivered on next conversation turn (Claude Code docs behavior vs July historical note discrepancy). Could affect whether startup needs to wait for archiving. (pinned 2026-12-01)
+- [b1f2ced8] (general) Delete tracerfy_key_DELETE_ME.txt once key is copied; set TRACERFY_API_KEY as environment variable for Expireds script. (pinned 2026-12-01)
+- [765c1edd] (general) 12-01 World lesson recovery: monitor for successful backfill once fix (1) ships; if not recovered, backfill from stored replay (pinned 2026-12-01)
+- [7a0dd150] (general) Opus fixes #2-#7: atomic ticket saves, filename ordering, SessionEnd hook consolidation, world_trim race, session_start deadline, async delivery redesign — deferred pending fix (1) implementation and approval (pinned 2026-12-01)
+- [93670cb1] (general) Settings.json hook changes: modifications needed for fixes #4, #5, #6 (async SessionEnd chain, SessionStart world_trim consolidation) — deferred pending user approval (pinned 2026-12-01)
+- [f8f351be] (general) Async-delivery test: Opus recommends 6-case validation of async hook output before relying on it for orientation delivery — not yet scheduled (pinned 2026-12-01)
+- [e3a45f01] (general) world_replay.py script: currently in session scratchpad; asked if permanent storage desired, response not provided (pinned 2026-12-01)
+- [a7ed6cd6] (general) Check live log for WORLD NONE, WORLD FAILED, WORLD REPAIRED lines from next archive run to verify fix (1) works correctly (pinned 2026-12-01)
+- [b602d194] (general) Implement fix (2): atomic write_ticket after World step, plus convert remaining two non-atomic ticket writes (no settings.json changes) (pinned 2026-12-01)
+- [4f54e8e7] (general) Fixes (4)–(7) implementation: async SessionEnd chain, ticket sorting by timestamp (done in 3), async world_trim hook, and startup deadline. Requires design discussion before proceeding. (pinned 2026-12-01)
+- [58497902] (general) settings.json hook changes (associated with fixes 4–7). Not yet approved. (pinned 2026-12-01)
+- [cdd7560c] (general) Full privacy and secrets scan of the entire repo before pushing commits 78095ef, 593c242, 812db4f. Per-diff secrets checks passed but repo-wide scan still needed. (pinned 2026-12-01)
+- [3229746d] (general) Examine world_raw on the 2026-12-01 22:18 repaired ticket to see what formatting the model actually produced and what the repair function fixed. (pinned 2026-12-01)
+- [09915451] (general) Watch NONE vs FAILED vs REPAIRED log counts over approximately one week to establish baseline and detect anomalies. (pinned 2026-12-01)
+- [50aba13e] (general) Address World block growth: currently 142,328 characters. Investigate causes and develop mitigation strategy. (pinned 2026-12-01)
+- [e1f0f1b0] (general) Re-examine the 06a28e1e ticket from 2026-12-01 19:25 (the second 12-01 skip). Earlier judged benign but not re-checked after World contract implementation. (pinned 2026-12-01)

@@ -1,7 +1,7 @@
 # Block: world/patterns
 
 *Block ID: block-69939755-6d23-41d2-a7bc-c5dd85067011*
-*Exported: 2026-12-01*
+*Exported: 2026-12-02*
 
 ---
 
@@ -1134,3 +1134,27 @@ Automated systems that detect and report changes (new items, resolutions, state 
 
 [Explicit vs. inferred association in batch-oriented workflows — 2026-11-30]
 When a batch operation produces results that need association with contextual dimensions (projects, owners, priority levels), explicit association passed at invocation time is more reliable than inference from operational context.
+
+[A failed AI step must not look like "nothing to add" — 2026-12-01]
+When a step can legitimately return nothing, only an explicit 'nothing' token may mean nothing; a missing, empty or unreadable reply is a failure that must stay visible and retryable.
+
+[Set-aside tickets with startup visibility prevents silent indefinite deferral — 2026-12-01]
+When a step fails and work is deferred rather than lost, explicitly surfacing the deferred queue at startup prevents failures from becoming permanently invisible.
+
+[Raw response storage on work tickets enables post-facto failure diagnosis — 2026-12-01]
+Storing the raw external service response as a field on operational state (work tickets) enables retrospective inspection of what the service actually returned without creating separate storage.
+
+[Script retirement by extension renaming for accidental-rerun prevention — 2026-12-01]
+Utility scripts whose execution produces irreversible effects should be retired from active execution by removing the executable extension, creating a clear but persistent artifact of the tool's history.
+
+[Manual backfill with epistemic boundaries over speculative plausibility — 2026-12-01]
+When manually reconstructing lost work because automated capture failed, accuracy about what is unknown is more important than inventing plausible details to fill the gaps.
+
+[Embedded metadata extraction for authoritative temporal ordering — 2026-12-01]
+When naming schemes encode metadata (timestamps, sequences, identifiers), extract and use that encoded metadata as the authoritative ordering signal rather than relying on filesystem properties or external sequence context.
+
+[Concurrency failure simulation in test cases for pipeline state recovery — 2026-12-01]
+Test cases for multi-stage pipelines should explicitly simulate process crashes at identified state-corruption windows (mid-write, mid-insertion, mid-handoff) to verify that partial state remains readable and doesn't corrupt downstream processing.
+
+[Identifying all crash windows in a pipeline requires examining both process boundaries and operation sequences — 2026-12-01]
+In sequential pipelines with multiple stages and intermediate I/O operations, crash windows appear not just at stage boundaries but at every point where in-memory state has been modified but not yet persisted to durable state; complete safety requires atomic protection at all such windows, not just the primary phase transitions.
