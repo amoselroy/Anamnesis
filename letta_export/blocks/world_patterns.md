@@ -1164,3 +1164,18 @@ Multiple asynchronous processes operating on shared state can coordinate sequent
 
 [HTTP headers cannot contain non-ASCII characters, causing silent network-layer failures — 2026-12-02]
 HTTP headers are ASCII-only by specification; non-ASCII bytes in headers are silently dropped at the network layer, producing no error or warning, only delivery failure.
+
+[Implicit credential equivalents in monitoring infrastructure — 2026-12-03]
+Monitoring and alerting system identifiers (like ntfy.sh topic URLs) function as access credentials and must be treated, stored, and rotated accordingly, despite not being explicitly labeled as credentials.
+
+[Multi-artifact personal data exposure in version control — 2026-12-03]
+Personal information leaks through multiple artifact types simultaneously (code configuration, documentation prose, commit metadata, comments) and cannot be remediated piecemeal without leaving systematic gaps.
+
+[Backup preservation enabling recovery from destructive version operations — 2026-12-03]
+Destructive version control operations (history rewrites, force-push) should create a recovery branch before execution, trading minimal storage cost for recoverability if consequences prove unintended.
+
+[Startup hook output truncation preventing full context visibility — 2026-12-03]
+Files successfully loaded into startup state remain functionally inaccessible if the hook's output preview truncates at a fixed size limit, preventing examination of the full document.
+
+[Foundational documents authored in first person for universal applicability — 2026-12-03]
+A document authored in first person by one entity can be deliberately structured to apply universally to any entity in a comparable structural position, widening its scope beyond the named author.

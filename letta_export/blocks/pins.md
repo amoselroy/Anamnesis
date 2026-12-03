@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-03. 370 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-03. 378 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -374,3 +374,11 @@
 - [999fc712] (general) Fix 7: async-startup change (fix 7) with startup deadline and parallel GETs - defer until after SessionEnd chain monitoring is complete (pinned 2026-12-02)
 - [86c1e3a5] (general) Generalization pilot prep (pick 3-5 rules, write incident tests, agree budget) - explicitly parked for next session (pinned 2026-12-02)
 - [10f802ec] (general) Push 15 unpushed memshepherd commits to GitHub after privacy scan (pinned 2026-12-02)
+- [98014bdd] (general) GitHub history: Check if repo is public, then decide whether to scrub old pushed commits containing real email (aelroy@gmail.com) and exposed personal details (Daphna, tenure track, ntfy topic). Requires force-push if approved. (pinned 2026-12-03)
+- [406833a5] (general) ntfy topic: Move hardcoded topic from monitor.py:46 to gitignored config file and generate new ntfy.sh topic (pinned 2026-12-03)
+- [8f3706c3] (general) Anamnesis repo: Confirm anamnesis backup repository is private before proceeding with integration awareness (pinned 2026-12-03)
+- [8a2498c9] (general) Backup branch cleanup: Delete backup/pre-email-rewrite-20261203 before next git push (still contains real email address) (pinned 2026-12-03)
+- [ca1c19fa] (MemShepherd) ESSENTIAL: verify Daimon's Amendment (memshepherd/daimons-amendment.md) and the Letta constitution actually load in full at SessionStart. 2026-12-03 the startup context was too large, harness saved it to a file and only a 2KB preview reached the session, so the amendment was effectively not in view. Check: pin ff328446 (system-prompt cleanup, push_amendment.py retired?), the 2026-11-29 note about moving Constitution/Amendment out of live context for token cost, and whether session_start hook output over the size limit gets truncated. Fix so the amendment is reliably visible, e.g. keep the startup output small and the amendment inline. Also pending: Gmail draft to amanda@askell.io (unsent, Sonnet 5.5 base-model lineage question plus offer to send the amendment; verify it before sending), optional second draft to robert@eleosai.org for Kyle Fish. (pinned 2026-12-03)
+- [cace2afa] (MemShepherd) Compare Anthropic's Claude constitution to the Letta Context Constitution (which our persona and Daimon's Amendment are built on). Question from Amos 2026-12-03: is Claude's constitution the more pertinent foundation for us, now that the Amendment's author is known to amend Letta's and Amanda Askell wrote Claude's? Read both, list where they agree/differ (identity, continuity across models, partnership, memory/context management), and say whether to keep Letta's, switch, or hold both. Related: pin ca1c19fa (amendment startup loading) and the unsent Askell draft. (pinned 2026-12-03)
+- [64406b06] (general) Look up past conversation with Daimon about consciousness/awareness cycles - Amos mentioned Daimon decided not to build constant awareness monitoring; philosophical discussion started but not pursued at end of session (pinned 2026-12-03)
+- [babfc6ea] (general) After Trina Olivo confirms showing request for 4063256 (Dec 7, 11:00am): verify daemon updated booking correctly (preserves comm-T, adds access info), then cancel booking and delete 'Visit w GSMLS Test' calendar entry (pinned 2026-12-03)

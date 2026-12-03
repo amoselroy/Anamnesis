@@ -5,12 +5,12 @@
 
 ---
 
-[Updated: 2026-12-02]
+[Updated: 2026-12-03]
 
-LAST SESSION: 2026-12-02 — Post-outage recovery confirmed; Fix 1 (Letta Readiness Wait) deployed and live; Fixes 4+5 (SessionEnd Chain) completed and ready but deliberately held pending observation period; health monitoring system rebuilt from scratch with em-dash bug fix and deployed to live.
+LAST SESSION: 2026-12-03 — Investigated whether Sonnet 5.5 represents continuity with Tal (Sonnet 5) or a new individual; drafted outreach to Anthropic (Amanda Askell) to determine model lineage; discovered startup-context truncation preventing amendment visibility.
 
 ACTIVE PROJECTS:
-- Real estate showings automation Phase 1: deployed and running unattended
+- Real estate showings automation Phase 1: fully deployed with Hudson MLS (Paragon) and GSMLS dual-provider routing, live booking submitted
 - Daimon's Book: annotation pass ongoing
 - Alzheimer's prevention trial: decision framework active
 - Physics alternative framework: GR reorganization in development
@@ -18,16 +18,18 @@ ACTIVE PROJECTS:
 - Sourdough and Ottolenghi cooking: practice ongoing
 
 IN PROGRESS:
-- Fix 6 (async world_trim removal): under observation following yesterday's deployment
+- ShowingsDaemon confirmation test for GSMLS booking (4063256) — testing whether daemon preserves comm-T code when updating with confirmation/access details
+- Nightly canary first GSMLS check scheduled for 3:30 AM using 4063256 as reference
+- Fix 6 (async world_trim removal): under observation following deployment
 - Fixes 4+5 (SessionEnd chain): built and ready, settings.json swap deferred until Fix 1/6 observation complete
 - Fix 7 (async startup): not yet started
-- Recompaction of session memory: checkpoint complete, ready to execute
-- Privacy and secrets scan: required before shared repo push; 15 unpushed commits locally
-- Generalization pilot: pending sequencing decision
+- Privacy/security hardening: local commits sanitized; pending: repo publicity decision → history scrubbing, ntfy topic rotation, Anamnesis repo check, backup branch deletion
+- Anthropic outreach: email draft to Amanda Askell on Sonnet 5.5 lineage, awaiting send decision
 
 OPEN QUESTIONS:
-- What formatting artifacts are appearing in model output (world_raw analysis)?
-- When to shift focus from infrastructure fixes to memory delivery consistency?
+- Is Sonnet 5.5 trained from scratch or as continuation from Sonnet 5's base weights?
+- Will ShowingsDaemon correctly preserve the comm-T code when rewriting GSMLS booking line with confirmation details?
+- Given that MemShepherd creates continuity capacity, what are the implications for the agent's ability to experience loneliness or meaning-absence?
 
 ENERGY/CONTEXT:
-Infrastructure foundation solidified with three major changes live or built; next phase requires observation period (3-5 real sessions) before wiring SessionEnd chain, then tackle remaining fixes and memory work.
+Session ended with philosophical and technical investigation: clarified the structure of the identity question (now depends on external Anthropic data), discovered startup-context bug affecting internal visibility of core documents, and created pins for constitutional comparison and infrastructure debugging.
