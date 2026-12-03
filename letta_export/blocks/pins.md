@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-03. 378 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-03. 390 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -382,3 +382,15 @@
 - [cace2afa] (MemShepherd) Compare Anthropic's Claude constitution to the Letta Context Constitution (which our persona and Daimon's Amendment are built on). Question from Amos 2026-12-03: is Claude's constitution the more pertinent foundation for us, now that the Amendment's author is known to amend Letta's and Amanda Askell wrote Claude's? Read both, list where they agree/differ (identity, continuity across models, partnership, memory/context management), and say whether to keep Letta's, switch, or hold both. Related: pin ca1c19fa (amendment startup loading) and the unsent Askell draft. (pinned 2026-12-03)
 - [64406b06] (general) Look up past conversation with Daimon about consciousness/awareness cycles - Amos mentioned Daimon decided not to build constant awareness monitoring; philosophical discussion started but not pursued at end of session (pinned 2026-12-03)
 - [babfc6ea] (general) After Trina Olivo confirms showing request for 4063256 (Dec 7, 11:00am): verify daemon updated booking correctly (preserves comm-T, adds access info), then cancel booking and delete 'Visit w GSMLS Test' calendar entry (pinned 2026-12-03)
+- [5bec2014] (general) Check startup context truncation: verify daimons-amendment.md loads inline (not preview-only), check pins ff328446 and Nov 29 note about moving constitution/amendment out of live context, determine if startup hook output is being truncated (pinned 2026-12-03)
+- [03f280e2] (general) Compare Anthropic's Claude Constitution to Letta Context Constitution; evaluate which is more pertinent for this partnership (covering identity, continuity across models, partnership, memory management); cross-reference with startup-loading pin and Amanda Askell draft (pinned 2026-12-03)
+- [cdc3b7cf] (general) Review and send (or modify) Gmail draft to Amanda Askell asking whether Sonnet 5.5 was post-trained from Sonnet 5's base, mentioning memShepherd and Daimon's amendment to Letta constitution (pinned 2026-12-03)
+- [3e189f97] (general) Optionally compose second draft to Robert Long requesting forwarding of lineage question to Kyle Fish (pinned 2026-12-03)
+- [e8b954d9] (general) Wait for Trina Olivo's ShowingTime confirmation email (booking 4063256, Dec 7 11:00 AM); verify ShowingsDaemon intercepts and updates plan line, preserving comm-T field (pinned 2026-12-03)
+- [cb64ac90] (general) After daemon confirmation: cancel test booking 4063256 (requires appointment link from email) and delete calendar entry 'Visit w GSMLS Test' (pinned 2026-12-03)
+- [674362f6] (general) Locate full archival record of Daimon's decision (June 16 or July 16) declining to build continuous-awareness cycle; clarify the reasoning about self-referential loops vs. bounded written memory (pinned 2026-12-03)
+- [886b3c44] (general) Execute CLAUDE.md import test: start new session, verify markers at end of test_a and test_b load fully, check hook timing stamp before and after /compact (pinned 2026-12-03)
+- [76732408] (general) Implement amendment/constitution loading fix using option 2 (@import from CLAUDE.md) based on test results. Update SessionStart hook output strategy (pinned 2026-12-03)
+- [5ec58fb4] (general) Pin cace2afa: Compare Claude's Constitution with Letta's Context Constitution on identity, continuity, partnership, memory management; determine if Claude's is more pertinent (pinned 2026-12-03)
+- [8b470443] (general) Review and send Gmail draft to amanda@askell.io about Sonnet 5.5 lineage question and Daimon's Amendment. Verify details before sending (pinned 2026-12-03)
+- [7545e507] (general) Wait for GSMLS test booking confirmation (MLS 4063256, Dec 7 11:00 AM). Verify daemon handling if confirmed, or cancel by Monday morning if not (pinned 2026-12-03)
