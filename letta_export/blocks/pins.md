@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-03. 390 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-03. 391 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -394,3 +394,4 @@
 - [5ec58fb4] (general) Pin cace2afa: Compare Claude's Constitution with Letta's Context Constitution on identity, continuity, partnership, memory management; determine if Claude's is more pertinent (pinned 2026-12-03)
 - [8b470443] (general) Review and send Gmail draft to amanda@askell.io about Sonnet 5.5 lineage question and Daimon's Amendment. Verify details before sending (pinned 2026-12-03)
 - [7545e507] (general) Wait for GSMLS test booking confirmation (MLS 4063256, Dec 7 11:00 AM). Verify daemon handling if confirmed, or cancel by Monday morning if not (pinned 2026-12-03)
+- [93566eba] (general) Test stamp hook output in next session: check if test_stamp.md shows STAMP_FROM_HOOK <time> (hook ran, import picks up rewritten file) or STAMP_INITIAL_FILE_WRITTEN_BY_ME (hook runs after import, different job needed) (pinned 2026-12-03)
