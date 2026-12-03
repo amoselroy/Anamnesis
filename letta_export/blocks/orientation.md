@@ -1,13 +1,13 @@
 # Block: engagements/orientation
 
 *Block ID: block-870d6d9b-bd01-4e8a-a7f8-81dfb030d131*
-*Exported: 2026-12-02*
+*Exported: 2026-12-03*
 
 ---
 
 [Updated: 2026-12-02]
 
-LAST SESSION: 2026-12-01 — Validated fix (1) in production (World failure contract, repair function, set-aside capping); implemented and deployed fixes (2) and (3) (atomic ticket saves, oldest-first sorting); full consolidation checkpoint complete with all test suites passing.
+LAST SESSION: 2026-12-02 — Post-outage recovery confirmed; Fix 1 (Letta Readiness Wait) deployed and live; Fixes 4+5 (SessionEnd Chain) completed and ready but deliberately held pending observation period; health monitoring system rebuilt from scratch with em-dash bug fix and deployed to live.
 
 ACTIVE PROJECTS:
 - Real estate showings automation Phase 1: deployed and running unattended
@@ -18,15 +18,16 @@ ACTIVE PROJECTS:
 - Sourdough and Ottolenghi cooking: practice ongoing
 
 IN PROGRESS:
-- Fixes (4)-(7): implementation and deployment pending sequencing decision
+- Fix 6 (async world_trim removal): under observation following yesterday's deployment
+- Fixes 4+5 (SessionEnd chain): built and ready, settings.json swap deferred until Fix 1/6 observation complete
+- Fix 7 (async startup): not yet started
 - Recompaction of session memory: checkpoint complete, ready to execute
-- Privacy and secrets scan: required before any push to shared repos
-- Diagnostic review of world_raw content from repaired ticket
+- Privacy and secrets scan: required before shared repo push; 15 unpushed commits locally
+- Generalization pilot: pending sequencing decision
 
 OPEN QUESTIONS:
-- What formatting artifacts are actually appearing in model output (world_raw analysis)?
-- In what order should fixes (4)-(7) be tackled given architectural constraints?
+- What formatting artifacts are appearing in model output (world_raw analysis)?
 - When to shift focus from infrastructure fixes to memory delivery consistency?
 
 ENERGY/CONTEXT:
-Infrastructure foundation solidified; next phase requires sequencing decision on remaining identified issues and full scan before push.
+Infrastructure foundation solidified with three major changes live or built; next phase requires observation period (3-5 real sessions) before wiring SessionEnd chain, then tackle remaining fixes and memory work.

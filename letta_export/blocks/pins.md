@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-02. 366 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-03. 370 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -370,3 +370,7 @@
 - [09915451] (general) Watch NONE vs FAILED vs REPAIRED log counts over approximately one week to establish baseline and detect anomalies. (pinned 2026-12-01)
 - [50aba13e] (general) Address World block growth: currently 142,328 characters. Investigate causes and develop mitigation strategy. (pinned 2026-12-01)
 - [e1f0f1b0] (general) Re-examine the 06a28e1e ticket from 2026-12-01 19:25 (the second 12-01 skip). Earlier judged benign but not re-checked after World contract implementation. (pinned 2026-12-01)
+- [e07ab544] (general) SessionEnd chain settings.json swap (fixes 4+5) - defer to after a few clean monitoring days with the readiness wait and marker changes in place (pinned 2026-12-02)
+- [999fc712] (general) Fix 7: async-startup change (fix 7) with startup deadline and parallel GETs - defer until after SessionEnd chain monitoring is complete (pinned 2026-12-02)
+- [86c1e3a5] (general) Generalization pilot prep (pick 3-5 rules, write incident tests, agree budget) - explicitly parked for next session (pinned 2026-12-02)
+- [10f802ec] (general) Push 15 unpushed memshepherd commits to GitHub after privacy scan (pinned 2026-12-02)

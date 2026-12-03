@@ -1,7 +1,7 @@
 # Block: world/patterns
 
 *Block ID: block-69939755-6d23-41d2-a7bc-c5dd85067011*
-*Exported: 2026-12-02*
+*Exported: 2026-12-03*
 
 ---
 
@@ -1158,3 +1158,9 @@ Test cases for multi-stage pipelines should explicitly simulate process crashes 
 
 [Identifying all crash windows in a pipeline requires examining both process boundaries and operation sequences — 2026-12-01]
 In sequential pipelines with multiple stages and intermediate I/O operations, crash windows appear not just at stage boundaries but at every point where in-memory state has been modified but not yet persisted to durable state; complete safety requires atomic protection at all such windows, not just the primary phase transitions.
+
+[Filesystem marker files for async process chain ordering — 2026-12-02]
+Multiple asynchronous processes operating on shared state can coordinate sequentially using lightweight marker files rather than locks or signals, eliminating race conditions where processes execute before their dependencies complete.
+
+[HTTP headers cannot contain non-ASCII characters, causing silent network-layer failures — 2026-12-02]
+HTTP headers are ASCII-only by specification; non-ASCII bytes in headers are silently dropped at the network layer, producing no error or warning, only delivery failure.
