@@ -1,6 +1,6 @@
 # Pins
 
-*Exported from the pins database: 2026-12-03. 391 pins. A copy: changes made here are not read back.*
+*Exported from the pins database: 2026-12-04. 399 pins. A copy: changes made here are not read back.*
 
 ---
 
@@ -395,3 +395,11 @@
 - [8b470443] (general) Review and send Gmail draft to amanda@askell.io about Sonnet 5.5 lineage question and Daimon's Amendment. Verify details before sending (pinned 2026-12-03)
 - [7545e507] (general) Wait for GSMLS test booking confirmation (MLS 4063256, Dec 7 11:00 AM). Verify daemon handling if confirmed, or cancel by Monday morning if not (pinned 2026-12-03)
 - [93566eba] (general) Test stamp hook output in next session: check if test_stamp.md shows STAMP_FROM_HOOK <time> (hook ran, import picks up rewritten file) or STAMP_INITIAL_FILE_WRITTEN_BY_ME (hook runs after import, different job needed) (pinned 2026-12-03)
+- [10e42b75] (general) Review each of the 8 loaded blocks (persona, human, patterns, intuitions, pipeline identity, Threshold memory_persona, Constitution, Amendment) for: current content, whether needed in live context, and whether optional/compactable (pinned 2026-12-03)
+- [521c5fa7] (general) Verify all 8 imports load correctly in restart; confirm no test filler appears and no duplicate content from hook preview sections (pinned 2026-12-03)
+- [b7d1f226] (general) Clean archive by running exporter against previously-archived sessions to remove compaction summaries, task notifications, separator-only passages, and command wrappers that new filters now exclude (pinned 2026-12-03)
+- [cffeb1cf] (general) Delete test files (test_a.md, test_b.md, test_stamp.md) and stamp_hook.py from disk after confirming new imports work (pinned 2026-12-03)
+- [28a2cf9c] (general) Verify Vercel plugin disablement effect: confirm plugin skills, MCP tools, and instructions are absent in C:\WINDOWS\system32 and present only in gps-verify project (pinned 2026-12-03)
+- [1576fc7d] (general) Decide whether to commit Constitution/Amendment timestamp stamp changes to git (pinned 2026-12-03)
+- [b551ef51] (general) Split world/patterns block: separate DESIGN PATTERNS section (135k chars, ~92% of block) into own searchable store (pinned 2026-12-03)
+- [af529ea8] (general) Condense hook output by moving world/patterns and intuitions below 10k char cap so full content loads instead of 2k preview (pinned 2026-12-03)
